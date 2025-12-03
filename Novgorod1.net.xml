@@ -1,0 +1,737 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-12-01T16:56:32.638682+03:00 by Eclipse SUMO netedit 1.25.0
+<neteditConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumocfg-file value="C:\Program Files (x86)\Eclipse\Sumo\MyModels\Novgorod1\Novgorod1Sumo.sumocfg"/>
+        <route-files value="C:\Program Files (x86)\Eclipse\Sumo\MyModels\Novgorod1\routes.rou.xml"/>
+        <sumo-net-file value="C:\Program Files (x86)\Eclipse\Sumo\MyModels\Novgorod1\Novgorod1.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Program Files (x86)\Eclipse\Sumo\MyModels\Novgorod1\Novgorod1.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="0"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.50"/>
+        <rectangular-lane-cut value="0"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="0"/>
+    </pedestrian>
+
+    <netedit>
+        <ignore.additionalelements value="0"/>
+        <ignore.routeelements value="0"/>
+    </netedit>
+
+</neteditConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" avoidOverlap="0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-633.29,-375.18,634.99,403.36" origBoundary="-10000000000.00,-10000000000.00,10000000000.00,10000000000.00" projParameter="!"/>
+
+    <edge id=":BridgeExit_0" function="internal">
+        <lane id=":BridgeExit_0_0" index="0" speed="13.89" length="25.47" shape="13.09,-53.38 -10.25,-43.18"/>
+    </edge>
+    <edge id=":BridgeExit_1" function="internal">
+        <lane id=":BridgeExit_1_0" index="0" speed="13.89" length="24.93" shape="11.85,-56.32 4.95,-53.62 -1.62,-51.40 -7.39,-49.77 -11.88,-48.80"/>
+    </edge>
+    <edge id=":BridgeXVelikaya_0" function="internal">
+        <lane id=":BridgeXVelikaya_0_0" index="0" speed="13.39" length="29.40" shape="-44.36,-29.53 -53.41,-25.25 -59.88,-20.70 -63.77,-15.86 -65.08,-10.75"/>
+    </edge>
+    <edge id=":BspXGazon_0" function="internal">
+        <lane id=":BspXGazon_0_0" index="0" speed="13.89" length="59.78" shape="-374.21,-31.48 -390.40,-29.25 -403.62,-23.40 -413.88,-13.91 -421.18,-0.80"/>
+    </edge>
+    <edge id=":BspXGazon_1" function="internal">
+        <lane id=":BspXGazon_1_0" index="0" speed="13.89" length="64.94" shape="-374.27,-34.68 -387.67,-37.01 -407.66,-42.63 -426.46,-48.93 -436.28,-53.32"/>
+    </edge>
+    <edge id=":BspXGazon_2" function="internal">
+        <lane id=":BspXGazon_2_0" index="0" speed="13.89" length="60.62" shape="-431.30,-58.64 -420.00,-52.63 -401.94,-46.03 -384.32,-40.72 -374.35,-38.58"/>
+    </edge>
+    <edge id=":BspXGazon_3" function="internal">
+        <lane id=":BspXGazon_3_0" index="0" speed="13.89" length="3.32" shape="-433.48,-56.30 -431.35,-53.76"/>
+    </edge>
+    <edge id=":BspXGazon_6" function="internal">
+        <lane id=":BspXGazon_6_0" index="0" speed="13.89" length="57.45" shape="-431.35,-53.76 -423.35,-44.22 -417.92,-30.94 -417.20,-16.46 -421.18,-0.80"/>
+    </edge>
+    <edge id=":BspXGazon_4" function="internal">
+        <lane id=":BspXGazon_4_0" index="0" speed="13.89" length="54.12" shape="-427.60,-3.30 -423.72,-17.99 -423.88,-31.22 -428.06,-43.00 -436.28,-53.32"/>
+    </edge>
+    <edge id=":BspXGazon_5" function="internal">
+        <lane id=":BspXGazon_5_0" index="0" speed="13.89" length="66.26" shape="-424.62,-2.14 -416.36,-17.82 -405.22,-29.11 -391.22,-36.04 -374.35,-38.58"/>
+    </edge>
+    <edge id=":BspXKozmodemyanskaya_0" function="internal">
+        <lane id=":BspXKozmodemyanskaya_0_0" index="0" speed="10.32" length="31.49" shape="-469.68,127.07 -473.39,138.69 -474.10,146.97 -471.79,151.89 -466.48,153.47"/>
+    </edge>
+    <edge id=":BspXKozmodemyanskaya_1" function="internal">
+        <lane id=":BspXKozmodemyanskaya_1_0" index="0" speed="13.89" length="80.00" shape="-469.68,127.07 -498.91,201.55"/>
+        <lane id=":BspXKozmodemyanskaya_1_1" index="1" speed="13.89" length="80.00" shape="-472.66,125.89 -501.87,200.35"/>
+    </edge>
+    <edge id=":BspXKozmodemyanskaya_3" function="internal">
+        <lane id=":BspXKozmodemyanskaya_3_0" index="0" speed="13.89" length="42.75" shape="-507.78,152.55 -498.81,149.20 -490.99,143.23 -484.32,134.65 -478.81,123.46"/>
+    </edge>
+    <edge id=":BspXKozmodemyanskaya_4" function="internal">
+        <lane id=":BspXKozmodemyanskaya_4_0" index="0" speed="13.89" length="41.11" shape="-507.02,159.74 -497.88,158.86 -486.75,156.73 -475.63,154.54 -466.48,153.47"/>
+        <lane id=":BspXKozmodemyanskaya_4_1" index="1" speed="13.89" length="41.11" shape="-507.08,162.94 -497.92,162.06 -486.76,159.93 -475.60,157.74 -466.44,156.67"/>
+    </edge>
+    <edge id=":BspXKozmodemyanskaya_6" function="internal">
+        <lane id=":BspXKozmodemyanskaya_6_0" index="0" speed="12.36" length="45.20" shape="-507.08,162.94 -498.05,166.18 -495.20,174.47 -496.99,186.34 -501.87,200.35"/>
+    </edge>
+    <edge id=":BspXKozmodemyanskaya_7" function="internal">
+        <lane id=":BspXKozmodemyanskaya_7_0" index="0" speed="13.89" length="79.94" shape="-507.71,197.98 -478.81,123.46"/>
+        <lane id=":BspXKozmodemyanskaya_7_1" index="1" speed="13.89" length="79.94" shape="-504.74,199.19 -475.83,124.64"/>
+    </edge>
+    <edge id=":BspXKozmodemyanskaya_9" function="internal">
+        <lane id=":BspXKozmodemyanskaya_9_0" index="0" speed="13.89" length="8.36" shape="-504.74,199.19 -501.14,191.65"/>
+    </edge>
+    <edge id=":BspXKozmodemyanskaya_10" function="internal">
+        <lane id=":BspXKozmodemyanskaya_10_0" index="0" speed="13.89" length="51.70" shape="-501.14,191.65 -495.91,180.70 -486.59,167.45 -476.76,159.44 -466.44,156.67"/>
+    </edge>
+    <edge id=":BspXYakovleva_0" function="internal">
+        <lane id=":BspXYakovleva_0_0" index="0" speed="13.89" length="34.29" shape="-542.69,348.21 -549.76,349.69 -556.08,353.84 -561.67,360.68 -566.51,370.19"/>
+    </edge>
+    <edge id=":BspXYakovleva_1" function="internal">
+        <lane id=":BspXYakovleva_1_0" index="0" speed="13.89" length="34.94" shape="-542.69,348.21 -551.17,347.95 -560.71,346.77 -569.93,344.52 -577.46,341.01"/>
+        <lane id=":BspXYakovleva_1_1" index="1" speed="13.89" length="34.94" shape="-542.75,345.01 -550.94,344.83 -559.85,343.85 -568.43,341.78 -575.66,338.35"/>
+    </edge>
+    <edge id=":BspXYakovleva_3" function="internal">
+        <lane id=":BspXYakovleva_3_0" index="0" speed="13.89" length="55.44" shape="-546.31,318.56 -566.51,370.19"/>
+    </edge>
+    <edge id=":BspXYakovleva_4" function="internal">
+        <lane id=":BspXYakovleva_4_0" index="0" speed="12.12" length="8.08" shape="-549.28,317.36 -552.68,324.68"/>
+    </edge>
+    <edge id=":BspXYakovleva_8" function="internal">
+        <lane id=":BspXYakovleva_8_0" index="0" speed="12.12" length="31.21" shape="-552.68,324.68 -554.72,329.07 -560.72,337.33 -567.60,340.85 -575.66,338.35"/>
+    </edge>
+    <edge id=":BspXYakovleva_5" function="internal">
+        <lane id=":BspXYakovleva_5_0" index="0" speed="12.16" length="28.70" shape="-573.86,367.16 -571.26,358.54 -570.99,351.30 -573.06,345.46 -577.46,341.01"/>
+    </edge>
+    <edge id=":BspXYakovleva_6" function="internal">
+        <lane id=":BspXYakovleva_6_0" index="0" speed="13.89" length="55.59" shape="-570.90,368.38 -567.41,357.42 -563.08,341.65 -558.76,325.88 -555.25,314.93"/>
+        <lane id=":BspXYakovleva_6_1" index="1" speed="13.89" length="55.59" shape="-570.90,368.38 -552.29,316.13"/>
+    </edge>
+    <edge id=":FrXBm_0" function="internal">
+        <lane id=":FrXBm_0_0" index="0" speed="10.11" length="24.62" shape="524.19,-259.05 521.64,-262.61 517.12,-264.01 510.62,-263.25 502.14,-260.33"/>
+    </edge>
+    <edge id=":FrXBm_1" function="internal">
+        <lane id=":FrXBm_1_0" index="0" speed="13.89" length="37.68" shape="527.25,-259.98 523.59,-269.37 519.80,-277.21 515.95,-285.03 512.08,-294.35"/>
+        <lane id=":FrXBm_1_1" index="1" speed="13.89" length="37.68" shape="530.32,-260.91 526.64,-270.32 522.84,-278.22 518.96,-286.10 515.09,-295.45"/>
+    </edge>
+    <edge id=":FrXBm_3" function="internal">
+        <lane id=":FrXBm_3_0" index="0" speed="12.11" length="13.59" shape="530.32,-260.91 529.00,-269.03 530.43,-274.20"/>
+    </edge>
+    <edge id=":FrXBm_12" function="internal">
+        <lane id=":FrXBm_12_0" index="0" speed="12.11" length="19.01" shape="530.43,-274.20 530.91,-275.95 536.06,-281.66 544.43,-286.16"/>
+    </edge>
+    <edge id=":FrXBm_4" function="internal">
+        <lane id=":FrXBm_4_0" index="0" speed="10.05" length="21.61" shape="546.85,-279.95 541.42,-276.99 538.04,-273.20 536.73,-268.56 537.49,-263.08"/>
+    </edge>
+    <edge id=":FrXBm_5" function="internal">
+        <lane id=":FrXBm_5_0" index="0" speed="13.89" length="48.92" shape="545.69,-282.93 500.90,-263.27"/>
+    </edge>
+    <edge id=":FrXBm_6" function="internal">
+        <lane id=":FrXBm_6_0" index="0" speed="10.40" length="24.81" shape="523.70,-298.58 527.05,-292.42 531.43,-288.79 536.84,-287.70 543.27,-289.14"/>
+    </edge>
+    <edge id=":FrXBm_7" function="internal">
+        <lane id=":FrXBm_7_0" index="0" speed="13.89" length="38.08" shape="523.70,-298.58 537.49,-263.08"/>
+    </edge>
+    <edge id=":FrXBm_8" function="internal">
+        <lane id=":FrXBm_8_0" index="0" speed="13.89" length="12.37" shape="520.69,-297.49 522.64,-287.01 522.17,-285.36"/>
+    </edge>
+    <edge id=":FrXBm_13" function="internal">
+        <lane id=":FrXBm_13_0" index="0" speed="13.89" length="32.16" shape="522.17,-285.36 520.00,-277.82 512.75,-269.90 500.90,-263.27"/>
+    </edge>
+    <edge id=":FrXBm_9" function="internal">
+        <lane id=":FrXBm_9_0" index="0" speed="11.50" length="29.20" shape="498.15,-269.77 505.16,-273.93 509.31,-279.23 510.62,-285.67 509.07,-293.25"/>
+    </edge>
+    <edge id=":FrXBm_10" function="internal">
+        <lane id=":FrXBm_10_0" index="0" speed="13.89" length="49.10" shape="498.15,-269.77 543.27,-289.14"/>
+    </edge>
+    <edge id=":FrXBm_11" function="internal">
+        <lane id=":FrXBm_11_0" index="0" speed="12.77" length="15.07" shape="499.40,-266.82 511.88,-271.37 513.64,-271.62"/>
+    </edge>
+    <edge id=":FrXBm_14" function="internal">
+        <lane id=":FrXBm_14_0" index="0" speed="12.77" length="25.80" shape="513.64,-271.62 522.04,-272.79 529.65,-270.06 534.43,-262.16"/>
+    </edge>
+    <edge id=":FrXBmNorthEntrance_0" function="internal">
+        <lane id=":FrXBmNorthEntrance_0_0" index="0" speed="7.53" length="13.01" shape="534.26,-239.54 532.64,-242.49 530.34,-244.13 527.35,-244.43 523.67,-243.41"/>
+    </edge>
+    <edge id=":FrXBmNorthEntrance_1" function="internal">
+        <lane id=":FrXBmNorthEntrance_1_0" index="0" speed="13.89" length="13.26" shape="534.26,-239.54 532.49,-243.05 530.59,-245.12 528.71,-247.20 526.99,-250.73"/>
+        <lane id=":FrXBmNorthEntrance_1_1" index="1" speed="13.89" length="13.26" shape="537.28,-240.60 535.51,-244.10 533.61,-246.17 531.74,-248.23 530.02,-251.75"/>
+        <lane id=":FrXBmNorthEntrance_1_2" index="2" speed="13.89" length="13.26" shape="537.28,-240.60 533.05,-252.77"/>
+    </edge>
+    <edge id=":FrXBmNorthExit_0" function="internal">
+        <lane id=":FrXBmNorthExit_0_0" index="0" speed="8.76" length="16.84" shape="548.94,-254.51 544.44,-252.18 541.67,-249.28 540.61,-245.79 541.27,-241.73"/>
+    </edge>
+    <edge id=":FrXBmNorthExit_1" function="internal">
+        <lane id=":FrXBmNorthExit_1_0" index="0" speed="13.89" length="18.91" shape="538.28,-260.47 539.68,-254.37 540.19,-249.46 540.50,-245.37 541.27,-241.73"/>
+        <lane id=":FrXBmNorthExit_1_1" index="1" speed="13.89" length="18.91" shape="535.22,-259.54 541.27,-241.73"/>
+    </edge>
+    <edge id=":FrXBmSouth_0" function="internal">
+        <lane id=":FrXBmSouth_0_0" index="0" speed="9.39" length="20.23" shape="507.43,-297.77 505.53,-299.67 501.74,-300.09 496.07,-299.03 488.51,-296.50"/>
+        <lane id=":FrXBmSouth_0_1" index="1" speed="10.43" length="25.17" shape="510.42,-298.92 507.84,-302.06 503.15,-303.20 496.32,-302.34 487.37,-299.48"/>
+    </edge>
+    <edge id=":FrXBmSouth_2" function="internal">
+        <lane id=":FrXBmSouth_2_0" index="0" speed="13.89" length="20.29" shape="510.42,-298.92 504.21,-318.25"/>
+        <lane id=":FrXBmSouth_2_1" index="1" speed="13.89" length="20.29" shape="513.41,-300.06 507.21,-319.37"/>
+    </edge>
+    <edge id=":FrXBmSouth_4" function="internal">
+        <lane id=":FrXBmSouth_4_0" index="0" speed="8.96" length="18.12" shape="512.84,-321.49 515.13,-317.41 518.37,-315.09 522.54,-314.53 527.65,-315.73"/>
+    </edge>
+    <edge id=":FrXBmSouth_5" function="internal">
+        <lane id=":FrXBmSouth_5_0" index="0" speed="13.89" length="20.36" shape="512.84,-321.49 515.21,-316.00 517.32,-312.38 519.46,-308.77 521.89,-303.31"/>
+        <lane id=":FrXBmSouth_5_1" index="1" speed="13.89" length="20.36" shape="509.84,-320.36 512.21,-314.87 514.33,-311.25 516.47,-307.63 518.90,-302.16"/>
+    </edge>
+    <edge id=":PredtechenskayaExit_0" function="internal">
+        <lane id=":PredtechenskayaExit_0_0" index="0" speed="13.41" length="15.42" shape="-537.87,154.43 -533.52,156.40 -529.86,156.94 -526.49,156.57 -523.01,155.81"/>
+    </edge>
+    <edge id=":PredtechenskayaExit_1" function="internal">
+        <lane id=":PredtechenskayaExit_1_0" index="0" speed="13.89" length="17.86" shape="-537.87,154.43 -533.52,156.99 -530.34,158.49 -526.95,159.22 -521.95,159.47"/>
+        <lane id=":PredtechenskayaExit_1_1" index="1" speed="13.89" length="17.86" shape="-539.49,157.19 -534.72,159.99 -531.23,161.62 -527.50,162.40 -522.01,162.67"/>
+    </edge>
+    <edge id=":RozvajaXTikhvinskaya_0" function="internal">
+        <lane id=":RozvajaXTikhvinskaya_0_0" index="0" speed="7.39" length="11.86" shape="-238.19,-36.03 -241.60,-35.49 -244.02,-34.13 -245.43,-31.95 -245.85,-28.95"/>
+    </edge>
+    <edge id=":RozvajaXTikhvinskaya_1" function="internal">
+        <lane id=":RozvajaXTikhvinskaya_1_0" index="0" speed="13.89" length="18.28" shape="-238.19,-36.03 -256.39,-34.26"/>
+        <lane id=":RozvajaXTikhvinskaya_1_1" index="1" speed="13.89" length="18.28" shape="-238.29,-39.23 -256.47,-37.46"/>
+    </edge>
+    <edge id=":RozvajaXTikhvinskaya_3" function="internal">
+        <lane id=":RozvajaXTikhvinskaya_3_0" index="0" speed="13.89" length="18.23" shape="-256.63,-44.48 -238.44,-45.51"/>
+        <lane id=":RozvajaXTikhvinskaya_3_1" index="1" speed="13.89" length="18.23" shape="-256.56,-41.28 -238.34,-42.31"/>
+    </edge>
+    <edge id=":RozvajaXTikhvinskaya_5" function="internal">
+        <lane id=":RozvajaXTikhvinskaya_5_0" index="0" speed="8.53" length="3.52" shape="-256.56,-41.28 -253.39,-40.55 -253.20,-40.36"/>
+    </edge>
+    <edge id=":RozvajaXTikhvinskaya_6" function="internal">
+        <lane id=":RozvajaXTikhvinskaya_6_0" index="0" speed="8.53" length="12.66" shape="-253.20,-40.36 -251.08,-38.24 -249.63,-34.35 -249.05,-28.87"/>
+    </edge>
+    <edge id=":RozvajaXVelikaya_0" function="internal">
+        <lane id=":RozvajaXVelikaya_0_0" index="0" speed="13.89" length="37.11" shape="-50.80,-44.68 -87.77,-41.12"/>
+        <lane id=":RozvajaXVelikaya_0_1" index="1" speed="13.89" length="37.11" shape="-50.80,-44.68 -87.87,-44.32"/>
+    </edge>
+    <edge id=":RozvajaXVelikaya_2" function="internal">
+        <lane id=":RozvajaXVelikaya_2_0" index="0" speed="13.89" length="37.09" shape="-88.08,-50.36 -51.07,-52.94"/>
+        <lane id=":RozvajaXVelikaya_2_1" index="1" speed="13.89" length="37.09" shape="-87.97,-47.16 -50.97,-49.74"/>
+    </edge>
+    <edge id=":RozvajaXVelikaya_4" function="internal">
+        <lane id=":RozvajaXVelikaya_4_0" index="0" speed="12.73" length="38.52" shape="-71.57,-10.64 -72.57,-24.18 -75.60,-33.78 -80.67,-39.42 -87.77,-41.12"/>
+    </edge>
+    <edge id=":RozvajaXVelikaya_5" function="internal">
+        <lane id=":RozvajaXVelikaya_5_0" index="0" speed="13.89" length="51.64" shape="-71.57,-10.64 -70.27,-28.89 -66.42,-42.02 -60.02,-50.04 -51.07,-52.94"/>
+        <lane id=":RozvajaXVelikaya_5_1" index="1" speed="13.89" length="46.74" shape="-68.37,-10.64 -67.26,-27.53 -64.00,-39.67 -58.56,-47.08 -50.97,-49.74"/>
+    </edge>
+    <edge id=":clusterJ51_J52_0" function="internal">
+        <lane id=":clusterJ51_J52_0_0" index="0" speed="13.89" length="11.20" shape="-312.05,-39.79 -309.06,-40.42 -306.94,-41.71 -304.69,-43.01 -301.31,-43.64"/>
+        <lane id=":clusterJ51_J52_0_1" index="1" speed="13.89" length="11.20" shape="-312.05,-39.79 -301.25,-40.44"/>
+    </edge>
+    <edge id=":clusterJ65_J66_0" function="internal">
+        <lane id=":clusterJ65_J66_0_0" index="0" speed="13.89" length="24.12" shape="-437.74,41.71 -445.19,64.63"/>
+        <lane id=":clusterJ65_J66_0_1" index="1" speed="13.89" length="24.12" shape="-437.74,41.71 -448.17,63.47"/>
+    </edge>
+
+    <edge id="E1" from="J6" to="FrXBmSouth" priority="-1" spreadType="center" shape="491.35,-375.18 511.63,-320.13">
+        <lane id="E1_0" index="0" speed="13.89" length="57.82" shape="492.85,-375.73 512.84,-321.49"/>
+        <lane id="E1_1" index="1" speed="13.89" length="57.82" shape="489.85,-374.63 509.84,-320.36"/>
+    </edge>
+    <edge id="E10" from="FrXBm" to="BridgeExit" priority="-1" spreadType="center" shape="501.52,-261.80 12.47,-54.85">
+        <lane id="E10_0" index="0" speed="13.89" length="531.04" shape="502.14,-260.33 13.09,-53.38"/>
+        <lane id="E10_1" index="1" speed="13.89" length="531.04" shape="500.90,-263.27 11.85,-56.32"/>
+    </edge>
+    <edge id="E11" from="BridgeExit" to="RozvajaXVelikaya" priority="-1" spreadType="center" shape="-11.88,-48.80 -29.07,-45.97 -41.71,-44.94 -50.58,-44.69">
+        <lane id="E11_0" index="0" speed="13.89" length="39.19" shape="-11.88,-48.80 -29.07,-45.97 -41.71,-44.94 -50.80,-44.68"/>
+    </edge>
+    <edge id="E12" from="RozvajaXVelikaya" to="FrXBm" priority="-1" spreadType="center" shape="-51.02,-51.34 -41.75,-51.65 -29.28,-52.50 -14.78,-54.63 -1.04,-57.62 9.84,-60.97 244.39,-160.01 498.95,-268.37">
+        <lane id="E12_0" index="0" speed="13.89" length="592.95" shape="-51.07,-52.94 -41.83,-53.25 -29.45,-54.09 -15.07,-56.21 -1.45,-59.17 9.29,-62.48 243.77,-161.48 498.15,-269.77"/>
+        <lane id="E12_1" index="1" speed="13.89" length="592.95" shape="-50.97,-49.74 -41.67,-50.05 -29.11,-50.91 -14.49,-53.05 -0.63,-56.07 10.39,-59.46 245.01,-158.54 499.40,-266.82"/>
+    </edge>
+    <edge id="E13" from="J32" to="FrXBmNorthExit" priority="0" spreadType="center" shape="634.99,-287.24 548.94,-254.51">
+        <lane id="E13_0" index="0" speed="13.89" length="92.06" shape="634.99,-287.24 548.94,-254.51"/>
+    </edge>
+    <edge id="E14" from="FrXBmNorthExit" to="J35" priority="-1" spreadType="center" shape="541.27,-241.73 577.71,-137.36">
+        <lane id="E14_0" index="0" speed="13.89" length="110.55" shape="541.27,-241.73 577.71,-137.36"/>
+    </edge>
+    <edge id="E15" from="J36" to="FrXBmNorthEntrance" priority="-1" spreadType="center" shape="572.11,-137.06 535.77,-240.07">
+        <lane id="E15_0" index="0" speed="13.89" length="109.23" shape="570.60,-136.53 534.26,-239.54"/>
+        <lane id="E15_1" index="1" speed="13.89" length="109.23" shape="573.62,-137.59 537.28,-240.60"/>
+    </edge>
+    <edge id="E16" from="FrXBmNorthEntrance" to="J39" priority="-1" spreadType="center" shape="524.01,-243.55 410.07,-195.76">
+        <lane id="E16_0" index="0" speed="13.89" length="123.19" shape="523.67,-243.41 410.07,-195.76"/>
+    </edge>
+    <edge id="E17" from="FrXBmNorthEntrance" to="FrXBm" priority="-1" spreadType="center" shape="530.85,-249.28 529.25,-254.04">
+        <lane id="E17_0" index="0" speed="13.89" length="8.68" shape="526.99,-250.73 524.19,-259.05"/>
+        <lane id="E17_1" index="1" speed="13.89" length="8.68" shape="530.02,-251.75 527.25,-259.98"/>
+        <lane id="E17_2" index="2" speed="13.89" length="8.68" shape="533.05,-252.77 530.32,-260.91"/>
+    </edge>
+    <edge id="E18" from="BridgeExit" to="BridgeXVelikaya" priority="-1" spreadType="center" shape="-10.25,-43.18 -44.36,-29.53">
+        <lane id="E18_0" index="0" speed="13.89" length="36.74" shape="-10.25,-43.18 -44.36,-29.53"/>
+    </edge>
+    <edge id="E19" from="BridgeXVelikaya" to="J45" priority="-1" spreadType="center" shape="-65.08,-10.75 -65.36,54.38">
+        <lane id="E19_0" index="0" speed="13.89" length="65.13" shape="-65.08,-10.75 -65.36,54.38"/>
+    </edge>
+    <edge id="E2" from="FrXBmSouth" to="J9" priority="-1" spreadType="center" shape="505.71,-318.81 485.32,-373.10">
+        <lane id="E2_0" index="0" speed="13.89" length="57.99" shape="504.21,-318.25 483.82,-372.54"/>
+        <lane id="E2_1" index="1" speed="13.89" length="57.99" shape="507.21,-319.37 486.82,-373.66"/>
+    </edge>
+    <edge id="E20" from="J46" to="RozvajaXVelikaya" priority="-1" spreadType="center" shape="-70.05,53.60 -69.97,-10.64">
+        <lane id="E20_0" index="0" speed="13.89" length="64.24" shape="-71.65,53.60 -71.57,-10.64"/>
+        <lane id="E20_1" index="1" speed="13.89" length="64.24" shape="-68.45,53.60 -68.37,-10.64"/>
+    </edge>
+    <edge id="E21" from="RozvajaXTikhvinskaya" to="J49" priority="-1" spreadType="center" shape="-247.49,-30.70 -245.80,37.94">
+        <lane id="E21_0" index="0" speed="13.89" length="66.87" shape="-245.85,-28.95 -244.20,37.90"/>
+        <lane id="E21_1" index="1" speed="13.89" length="66.87" shape="-249.05,-28.87 -247.40,37.98"/>
+    </edge>
+    <edge id="E22" from="BspXGazon" to="clusterJ51_J52" priority="-1" spreadType="center" shape="-374.35,-38.58 -312.05,-39.79">
+        <lane id="E22_0" index="0" speed="13.89" length="62.31" shape="-374.35,-38.58 -312.05,-39.79"/>
+    </edge>
+    <edge id="E23" from="clusterJ51_J52" to="RozvajaXTikhvinskaya" priority="-1" spreadType="center" shape="-301.28,-42.04 -255.84,-42.89">
+        <lane id="E23_0" index="0" speed="13.89" length="44.69" shape="-301.31,-43.64 -256.63,-44.48"/>
+        <lane id="E23_1" index="1" speed="13.89" length="44.69" shape="-301.25,-40.44 -256.56,-41.28"/>
+    </edge>
+    <edge id="E24" from="RozvajaXTikhvinskaya" to="RozvajaXVelikaya" priority="-1" spreadType="center" shape="-238.39,-43.91 -90.12,-48.69">
+        <lane id="E24_0" index="0" speed="13.89" length="150.44" shape="-238.44,-45.51 -88.08,-50.36"/>
+        <lane id="E24_1" index="1" speed="13.89" length="150.44" shape="-238.34,-42.31 -87.97,-47.16"/>
+    </edge>
+    <edge id="E25" from="RozvajaXVelikaya" to="RozvajaXTikhvinskaya" priority="-1" spreadType="center" shape="-87.82,-42.72 -238.24,-37.63">
+        <lane id="E25_0" index="0" speed="13.89" length="150.51" shape="-87.77,-41.12 -238.19,-36.03"/>
+        <lane id="E25_1" index="1" speed="13.89" length="150.51" shape="-87.87,-44.32 -238.29,-39.23"/>
+    </edge>
+    <edge id="E26" from="RozvajaXTikhvinskaya" to="BspXGazon" priority="-1" spreadType="center" shape="-256.43,-35.86 -373.95,-33.09">
+        <lane id="E26_0" index="0" speed="13.89" length="117.85" shape="-256.39,-34.26 -374.21,-31.48"/>
+        <lane id="E26_1" index="1" speed="13.89" length="117.85" shape="-256.47,-37.46 -374.27,-34.68"/>
+    </edge>
+    <edge id="E27" from="J60" to="BspXGazon" priority="-1" spreadType="center" shape="-468.70,-90.88 -432.01,-57.12">
+        <lane id="E27_0" index="0" speed="13.89" length="49.34" shape="-467.62,-92.06 -431.30,-58.64"/>
+        <lane id="E27_1" index="1" speed="13.89" length="49.34" shape="-469.78,-89.70 -433.48,-56.30"/>
+    </edge>
+    <edge id="E28" from="BspXGazon" to="J63" priority="-1" spreadType="center" shape="-436.28,-53.32 -471.92,-86.73">
+        <lane id="E28_0" index="0" speed="13.89" length="48.85" shape="-436.28,-53.32 -471.92,-86.73"/>
+    </edge>
+    <edge id="E29" from="BspXGazon" to="clusterJ65_J66" priority="-1" spreadType="center" shape="-421.18,-0.80 -437.74,41.71">
+        <lane id="E29_0" index="0" speed="13.89" length="45.62" shape="-421.18,-0.80 -437.74,41.71"/>
+    </edge>
+    <edge id="E30" from="clusterJ65_J66" to="BspXKozmodemyanskaya" priority="-1" spreadType="center" shape="-446.68,64.05 -471.35,126.94">
+        <lane id="E30_0" index="0" speed="13.89" length="67.06" shape="-445.19,64.63 -469.68,127.07"/>
+        <lane id="E30_1" index="1" speed="13.89" length="67.06" shape="-448.17,63.47 -472.66,125.89"/>
+    </edge>
+    <edge id="E31" from="BspXKozmodemyanskaya" to="BspXGazon" priority="-1" spreadType="center" shape="-477.32,124.05 -452.70,61.69 -439.66,32.71 -426.30,-2.23">
+        <lane id="E31_0" index="0" speed="13.89" length="136.76" shape="-478.81,123.46 -454.17,61.07 -441.14,32.10 -427.60,-3.30"/>
+        <lane id="E31_1" index="1" speed="13.89" length="136.76" shape="-475.83,124.64 -451.23,62.31 -438.18,33.32 -424.62,-2.14"/>
+    </edge>
+    <edge id="E32" from="BspXKozmodemyanskaya" to="J71" priority="-1" spreadType="center" shape="-466.46,155.07 -318.58,152.95">
+        <lane id="E32_0" index="0" speed="13.89" length="147.90" shape="-466.48,153.47 -318.60,151.35"/>
+        <lane id="E32_1" index="1" speed="13.89" length="147.90" shape="-466.44,156.67 -318.56,154.55"/>
+    </edge>
+    <edge id="E33" from="J72" to="PredtechenskayaExit" priority="-1" spreadType="center" shape="-555.99,145.57 -538.68,155.81">
+        <lane id="E33_0" index="0" speed="13.89" length="20.11" shape="-555.18,144.19 -537.87,154.43"/>
+        <lane id="E33_1" index="1" speed="13.89" length="20.11" shape="-556.80,146.95 -539.49,157.19"/>
+    </edge>
+    <edge id="E34" from="PredtechenskayaExit" to="BspXKozmodemyanskaya" priority="-1" spreadType="center" shape="-521.98,161.07 -507.05,161.34">
+        <lane id="E34_0" index="0" speed="13.89" length="14.93" shape="-521.95,159.47 -507.02,159.74"/>
+        <lane id="E34_1" index="1" speed="13.89" length="14.93" shape="-522.01,162.67 -507.08,162.94"/>
+    </edge>
+    <edge id="E35" from="PredtechenskayaExit" to="BspXKozmodemyanskaya" priority="-1" spreadType="center" shape="-523.01,155.81 -507.78,152.55">
+        <lane id="E35_0" index="0" speed="13.89" length="15.57" shape="-523.01,155.81 -507.78,152.55"/>
+    </edge>
+    <edge id="E36" from="J78" to="BspXYakovleva" priority="-1" spreadType="center" shape="-447.16,344.85 -542.72,346.61">
+        <lane id="E36_0" index="0" speed="13.89" length="95.58" shape="-447.13,346.45 -542.69,348.21"/>
+        <lane id="E36_1" index="1" speed="13.89" length="95.58" shape="-447.19,343.25 -542.75,345.01"/>
+    </edge>
+    <edge id="E37" from="BspXYakovleva" to="J81" priority="-1" spreadType="center" shape="-576.56,339.68 -633.29,301.39">
+        <lane id="E37_0" index="0" speed="13.89" length="68.44" shape="-577.46,341.01 -634.19,302.72"/>
+        <lane id="E37_1" index="1" speed="13.89" length="68.44" shape="-575.66,338.35 -632.39,300.06"/>
+    </edge>
+    <edge id="E38" from="BspXKozmodemyanskaya" to="BspXYakovleva" priority="-1" spreadType="center" shape="-500.39,200.95 -547.68,317.67">
+        <lane id="E38_0" index="0" speed="13.89" length="126.25" shape="-498.91,201.55 -546.31,318.56"/>
+        <lane id="E38_1" index="1" speed="13.89" length="126.25" shape="-501.87,200.35 -549.28,317.36"/>
+    </edge>
+    <edge id="E39" from="BspXYakovleva" to="BspXKozmodemyanskaya" priority="-1" spreadType="center" shape="-553.77,315.53 -506.52,199.31">
+        <lane id="E39_0" index="0" speed="13.89" length="126.24" shape="-555.25,314.93 -507.71,197.98"/>
+        <lane id="E39_1" index="1" speed="13.89" length="126.24" shape="-552.29,316.13 -504.74,199.19"/>
+    </edge>
+    <edge id="E4" from="FrXBmSouth" to="J15" priority="-1" spreadType="center" shape="528.21,-314.23 607.32,-343.73">
+        <lane id="E4_0" index="0" speed="13.89" length="84.43" shape="527.65,-315.73 606.76,-345.23"/>
+        <lane id="E4_1" index="1" speed="13.89" length="84.43" shape="528.77,-312.73 607.88,-342.23"/>
+    </edge>
+    <edge id="E40" from="J86" to="BspXYakovleva" priority="-1" spreadType="center" shape="-585.49,400.18 -572.88,369.00">
+        <lane id="E40_0" index="0" speed="13.89" length="34.96" shape="-586.97,399.58 -573.86,367.16"/>
+        <lane id="E40_1" index="1" speed="13.89" length="34.96" shape="-584.01,400.78 -570.90,368.38"/>
+    </edge>
+    <edge id="E41" from="BspXYakovleva" to="J89" priority="-1" spreadType="center" shape="-566.51,370.19 -580.18,403.36">
+        <lane id="E41_0" index="0" speed="13.89" length="35.88" shape="-566.51,370.19 -580.18,403.36"/>
+    </edge>
+    <edge id="E42" from="FrXBm" to="FrXBmNorthExit" priority="1" spreadType="center" shape="535.96,-262.62 538.00,-255.89">
+        <lane id="E42_0" index="0" speed="13.89" length="2.73" shape="537.49,-263.08 538.28,-260.47"/>
+        <lane id="E42_1" index="1" speed="13.89" length="2.73" shape="534.43,-262.16 535.22,-259.54"/>
+    </edge>
+    <edge id="E5" from="FrXBmSouth" to="J17" priority="-1" spreadType="center" shape="487.94,-297.99 399.82,-264.08">
+        <lane id="E5_0" index="0" speed="13.89" length="94.42" shape="488.51,-296.50 400.39,-262.59"/>
+        <lane id="E5_1" index="1" speed="13.89" length="94.42" shape="487.37,-299.48 399.25,-265.57"/>
+    </edge>
+    <edge id="E6" from="FrXBmSouth" to="FrXBm" priority="-1" spreadType="center" shape="520.15,-303.38 522.17,-298.10">
+        <lane id="E6_0" index="0" speed="13.89" length="5.03" shape="521.89,-303.31 523.70,-298.58"/>
+        <lane id="E6_1" index="1" speed="13.89" length="5.03" shape="518.90,-302.16 520.69,-297.49"/>
+    </edge>
+    <edge id="E7" from="FrXBm" to="FrXBmSouth" priority="-1" spreadType="center" shape="512.08,-294.35 510.20,-299.51">
+        <lane id="E7_0" index="0" speed="13.89" length="4.86" shape="509.07,-293.25 507.43,-297.77"/>
+        <lane id="E7_1" index="1" speed="13.89" length="4.86" shape="512.08,-294.35 510.42,-298.92"/>
+        <lane id="E7_2" index="2" speed="13.89" length="4.86" shape="515.09,-295.45 513.41,-300.06"/>
+    </edge>
+    <edge id="E8" from="FrXBm" to="J23" priority="-1" spreadType="center" shape="543.85,-287.65 627.40,-320.24">
+        <lane id="E8_0" index="0" speed="13.89" length="89.68" shape="543.27,-289.14 626.82,-321.73"/>
+        <lane id="E8_1" index="1" speed="13.89" length="89.68" shape="544.43,-286.16 627.98,-318.75"/>
+    </edge>
+    <edge id="E9" from="J24" to="FrXBm" priority="-1" spreadType="center" shape="629.17,-313.86 546.05,-281.35">
+        <lane id="E9_0" index="0" speed="13.89" length="89.01" shape="629.75,-312.37 546.85,-279.95"/>
+        <lane id="E9_1" index="1" speed="13.89" length="89.01" shape="628.59,-315.35 545.69,-282.93"/>
+    </edge>
+
+    <tlLogic id="TLS_BSPxG" type="static" programID="0" offset="0">
+        <phase duration="36" state="GGGgrr"/>
+        <phase duration="3"  state="yyGgrr"/>
+        <phase duration="6"  state="rrGGrr"/>
+        <phase duration="3"  state="rryyrr"/>
+        <phase duration="2"  state="rrrrrr"/>
+        <phase duration="35" state="GrrrGG"/>
+        <phase duration="3"  state="yrrryy"/>
+        <phase duration="2"  state="rrrrrr"/>
+    </tlLogic>
+    <tlLogic id="TLS_BSPxK" type="static" programID="0" offset="0">
+        <phase duration="40" state="GGGrrrrGGg"/>
+        <phase duration="3"  state="yyyrrrryyy"/>
+        <phase duration="3"  state="rrrrrrrrrr"/>
+        <phase duration="40" state="rrrGGGGrrr"/>
+        <phase duration="3"  state="rrryyyyrrr"/>
+        <phase duration="1"  state="rrrrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="TLS_BSPxY" type="static" programID="0" offset="0">
+        <phase duration="37" state="rrrGgGGG"/>
+        <phase duration="3"  state="rrrGgyyy"/>
+        <phase duration="6"  state="rrrGGrrr"/>
+        <phase duration="3"  state="rrryyrrr"/>
+        <phase duration="1"  state="rrrrrrrr"/>
+        <phase duration="37" state="GGGrrrrr"/>
+        <phase duration="3"  state="yyyrrrrr"/>
+    </tlLogic>
+    <tlLogic id="TLS_FRxBM" type="static" programID="0" offset="0">
+        <phase duration="32" state="rrrrGGrrrGGg"/>
+        <phase duration="3"  state="rrrryyrrrGGg"/>
+        <phase duration="6"  state="rrrrrrrrrGGG"/>
+        <phase duration="3"  state="rrrrrrrrryyy"/>
+        <phase duration="1"  state="rrrrrrrrrrrr"/>
+        <phase duration="32" state="GGGgrrGGgGrr"/>
+        <phase duration="3"  state="yyygrryygyrr"/>
+        <phase duration="6"  state="rrrGrrrrGrrr"/>
+        <phase duration="3"  state="rrryrrrryrrr"/>
+        <phase duration="1"  state="rrrrrrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="TLS_RxV" type="static" programID="0" offset="0">
+        <phase duration="41" state="GGGGrrrG"/>
+        <phase duration="3"  state="yyyyrrrG"/>
+        <phase duration="41" state="rrrrGGGG"/>
+        <phase duration="3"  state="rrrryyyy"/>
+        <phase duration="2"  state="rrrrrrrr"/>
+    </tlLogic>
+
+    <junction id="BridgeExit" type="priority" x="-3.48" y="-48.95" incLanes="E10_0 E10_1" intLanes=":BridgeExit_0_0 :BridgeExit_1_0" shape="13.72,-51.90 11.22,-57.80 6.41,-55.73 2.84,-54.19 -0.16,-53.04 -3.22,-52.13 -6.99,-51.29 -12.14,-50.38 -11.62,-47.22 -10.84,-44.67 -9.66,-41.69">
+        <request index="0" response="00" foes="00" cont="0"/>
+        <request index="1" response="00" foes="00" cont="0"/>
+    </junction>
+    <junction id="BridgeXVelikaya" type="traffic_light" x="-54.72" y="-20.14" incLanes="E18_0" intLanes=":BridgeXVelikaya_0_0" shape="-43.77,-28.04 -44.95,-31.02 -51.58,-28.04 -57.00,-24.91 -61.22,-21.61 -64.24,-18.16 -66.06,-14.54 -66.68,-10.76 -63.48,-10.74 -62.92,-13.84 -61.27,-16.86 -58.53,-19.78 -54.70,-22.62 -49.78,-25.38">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="BspXGazon" type="traffic_light" x="-410.68" y="-30.86" incLanes="E26_0 E26_1 E27_0 E27_1 E31_0 E31_1" intLanes=":BspXGazon_0_0 :BspXGazon_1_0 :BspXGazon_2_0 :BspXGazon_6_0 :BspXGazon_4_0 :BspXGazon_5_0" shape="-374.18,-29.88 -374.38,-40.18 -385.92,-40.29 -395.87,-41.29 -404.77,-43.46 -413.11,-47.09 -421.41,-52.44 -430.20,-59.80 -437.37,-52.15 -431.68,-45.69 -427.71,-38.59 -425.46,-30.86 -424.95,-22.50 -426.16,-13.51 -429.09,-3.88 -419.69,-0.22 -415.30,-9.06 -409.64,-16.34 -402.69,-22.06 -394.47,-26.23 -384.96,-28.84">
+        <request index="0" response="000000" foes="001000" cont="0"/>
+        <request index="1" response="000000" foes="111000" cont="0"/>
+        <request index="2" response="000000" foes="100000" cont="0"/>
+        <request index="3" response="000011" foes="100011" cont="1"/>
+        <request index="4" response="000010" foes="000010" cont="0"/>
+        <request index="5" response="001110" foes="001110" cont="0"/>
+    </junction>
+    <junction id="BspXKozmodemyanskaya" type="traffic_light" x="-490.98" y="160.03" incLanes="E30_0 E30_1 E35_0 E34_0 E34_1 E39_0 E39_1" intLanes=":BspXKozmodemyanskaya_0_0 :BspXKozmodemyanskaya_1_0 :BspXKozmodemyanskaya_1_1 :BspXKozmodemyanskaya_3_0 :BspXKozmodemyanskaya_4_0 :BspXKozmodemyanskaya_4_1 :BspXKozmodemyanskaya_6_0 :BspXKozmodemyanskaya_7_0 :BspXKozmodemyanskaya_7_1 :BspXKozmodemyanskaya_10_0" shape="-466.41,158.27 -466.51,151.87 -470.23,151.00 -472.20,148.44 -472.71,144.52 -472.03,139.54 -470.43,133.82 -468.19,127.65 -480.30,122.87 -483.72,130.38 -487.63,136.75 -492.03,142.00 -496.91,146.12 -502.27,149.12 -508.11,150.99 -507.45,154.11 -506.99,158.14 -507.11,164.54 -503.55,165.85 -501.97,169.37 -502.07,174.67 -503.52,181.38 -506.00,189.08 -509.19,197.38 -497.42,202.15 -491.65,188.80 -486.11,177.86 -480.82,169.34 -475.77,163.23 -470.97,159.54">
+        <request index="0" response="0000000000" foes="0000110000" cont="0"/>
+        <request index="1" response="0000000000" foes="1001110000" cont="0"/>
+        <request index="2" response="0000000000" foes="1001110000" cont="0"/>
+        <request index="3" response="0110000000" foes="0110000000" cont="0"/>
+        <request index="4" response="1110000111" foes="1110000111" cont="0"/>
+        <request index="5" response="1110000111" foes="1110000111" cont="0"/>
+        <request index="6" response="1110000110" foes="1110000110" cont="0"/>
+        <request index="7" response="0000000000" foes="0001111000" cont="0"/>
+        <request index="8" response="0000000000" foes="0001111000" cont="0"/>
+        <request index="9" response="0000000110" foes="0001110110" cont="1"/>
+    </junction>
+    <junction id="BspXYakovleva" type="traffic_light" x="-560.02" y="343.11" incLanes="E36_0 E36_1 E38_0 E38_1 E40_0 E40_1" intLanes=":BspXYakovleva_0_0 :BspXYakovleva_1_0 :BspXYakovleva_1_1 :BspXYakovleva_3_0 :BspXYakovleva_8_0 :BspXYakovleva_5_0 :BspXYakovleva_6_0 :BspXYakovleva_6_1" shape="-542.66,349.81 -542.78,343.41 -546.75,342.55 -548.87,339.99 -549.45,336.05 -548.77,331.06 -547.14,325.32 -544.83,319.16 -556.73,314.32 -559.78,321.46 -562.83,327.71 -565.87,332.73 -568.88,336.18 -571.86,337.73 -574.77,337.03 -578.35,342.33 -575.47,344.89 -573.55,348.04 -572.57,351.78 -572.54,356.11 -573.47,361.04 -575.34,366.55 -565.03,370.80 -562.04,364.46 -558.75,359.25 -555.17,355.18 -551.29,352.25 -547.12,350.46">
+        <request index="0" response="00001000" foes="00001000" cont="0"/>
+        <request index="1" response="11111000" foes="11111000" cont="0"/>
+        <request index="2" response="11111000" foes="11111000" cont="0"/>
+        <request index="3" response="00000000" foes="00000111" cont="0"/>
+        <request index="4" response="11000000" foes="11000110" cont="1"/>
+        <request index="5" response="00000000" foes="00000110" cont="0"/>
+        <request index="6" response="00000000" foes="00010110" cont="0"/>
+        <request index="7" response="00000000" foes="00010110" cont="0"/>
+    </junction>
+    <junction id="FrXBm" type="traffic_light" x="523.73" y="-276.03" incLanes="E17_0 E17_1 E17_2 E9_0 E9_1 E6_0 E6_1 E12_0 E12_1" intLanes=":FrXBm_0_0 :FrXBm_1_0 :FrXBm_1_1 :FrXBm_12_0 :FrXBm_4_0 :FrXBm_5_0 :FrXBm_6_0 :FrXBm_7_0 :FrXBm_13_0 :FrXBm_9_0 :FrXBm_10_0 :FrXBm_14_0" shape="522.66,-258.59 539.02,-263.55 538.38,-266.85 538.56,-269.82 539.55,-272.47 541.36,-274.79 543.99,-276.79 547.44,-278.46 542.69,-290.63 538.76,-289.53 535.24,-289.43 532.12,-290.34 529.41,-292.26 527.10,-295.19 525.20,-299.13 507.57,-292.71 508.80,-287.98 508.86,-283.71 507.77,-279.90 505.52,-276.55 502.10,-273.67 497.52,-271.24 502.77,-258.85 508.13,-260.88 512.68,-262.08 516.41,-262.45 519.31,-262.00 521.40,-260.71">
+        <request index="0"  response="000000000000" foes="000000000000" cont="0"/>
+        <request index="1"  response="110000100000" foes="110100100000" cont="0"/>
+        <request index="2"  response="110000100000" foes="110100100000" cont="0"/>
+        <request index="3"  response="100010100000" foes="100010100000" cont="1"/>
+        <request index="4"  response="000000000000" foes="000010000000" cont="0"/>
+        <request index="5"  response="000100001000" foes="100110001110" cont="0"/>
+        <request index="6"  response="010000000000" foes="010000000000" cont="0"/>
+        <request index="7"  response="010000110000" foes="010000111000" cont="0"/>
+        <request index="8"  response="110000100110" foes="110000100110" cont="1"/>
+        <request index="9"  response="000000000000" foes="000000000000" cont="0"/>
+        <request index="10" response="000100000000" foes="000111000110" cont="0"/>
+        <request index="11" response="000100101000" foes="000100101110" cont="1"/>
+    </junction>
+    <junction id="FrXBmNorthEntrance" type="priority" x="530.21" y="-244.30" incLanes="E15_0 E15_1" intLanes=":FrXBmNorthEntrance_0_0 :FrXBmNorthEntrance_1_0 :FrXBmNorthEntrance_1_1 :FrXBmNorthEntrance_1_2" shape="532.75,-239.01 538.79,-241.13 534.57,-253.28 525.47,-250.22 525.77,-247.94 525.50,-246.99 524.96,-246.17 524.15,-245.46 523.05,-244.88 524.29,-241.93 526.32,-242.61 528.11,-242.81 529.64,-242.56 530.93,-241.84 531.96,-240.65">
+        <request index="0" response="0000" foes="0000" cont="0"/>
+        <request index="1" response="0000" foes="0000" cont="0"/>
+        <request index="2" response="0000" foes="0000" cont="0"/>
+        <request index="3" response="0000" foes="0000" cont="0"/>
+    </junction>
+    <junction id="FrXBmNorthExit" type="priority" x="542.74" y="-250.71" incLanes="E13_0 E42_0 E42_1" intLanes=":FrXBmNorthExit_0_0 :FrXBmNorthExit_1_0 :FrXBmNorthExit_1_1" shape="539.76,-241.20 542.78,-242.26 542.27,-244.57 542.41,-246.67 543.20,-248.57 544.65,-250.25 546.75,-251.74 549.51,-253.01 548.37,-256.01 546.37,-255.47 544.61,-255.48 543.07,-256.03 541.75,-257.12 540.67,-258.76 539.82,-260.93 533.69,-259.08">
+        <request index="0" response="110" foes="110" cont="0"/>
+        <request index="1" response="100" foes="101" cont="0"/>
+        <request index="2" response="000" foes="011" cont="0"/>
+    </junction>
+    <junction id="FrXBmSouth" type="priority" x="510.64" y="-309.01" incLanes="E7_0 E7_1 E7_2 E1_0 E1_1" intLanes=":FrXBmSouth_0_0 :FrXBmSouth_0_1 :FrXBmSouth_2_0 :FrXBmSouth_2_1 :FrXBmSouth_4_0 :FrXBmSouth_5_0 :FrXBmSouth_5_1" shape="505.93,-297.20 523.39,-303.88 523.28,-306.69 524.01,-307.96 525.26,-309.14 527.03,-310.23 529.33,-311.23 527.09,-317.23 524.06,-316.36 521.38,-316.16 519.07,-316.63 517.13,-317.77 515.55,-319.58 514.33,-322.05 502.71,-317.68 503.24,-314.65 502.49,-311.72 500.47,-308.89 497.18,-306.15 492.62,-303.51 486.79,-300.98 489.09,-295.00 493.86,-296.72 497.84,-297.89 501.04,-298.53 503.45,-298.63 505.08,-298.18">
+        <request index="0" response="0000000" foes="0000000" cont="0"/>
+        <request index="1" response="0000000" foes="0000000" cont="0"/>
+        <request index="2" response="0000000" foes="0000000" cont="0"/>
+        <request index="3" response="0000000" foes="0000000" cont="0"/>
+        <request index="4" response="0000000" foes="0000000" cont="0"/>
+        <request index="5" response="0000000" foes="0000000" cont="0"/>
+        <request index="6" response="0000000" foes="0000000" cont="0"/>
+    </junction>
+    <junction id="J15" type="dead_end" x="607.32" y="-343.73" incLanes="E4_0 E4_1" intLanes="" shape="606.20,-346.73 608.44,-340.73"/>
+    <junction id="J17" type="dead_end" x="399.82" y="-264.08" incLanes="E5_0 E5_1" intLanes="" shape="400.97,-261.09 398.67,-267.07"/>
+    <junction id="J23" type="dead_end" x="627.40" y="-320.24" incLanes="E8_0 E8_1" intLanes="" shape="626.24,-323.22 628.56,-317.26"/>
+    <junction id="J24" type="dead_end" x="629.17" y="-313.86" incLanes="" intLanes="" shape="628.00,-316.84 630.34,-310.88"/>
+    <junction id="J32" type="dead_end" x="634.99" y="-287.24" incLanes="" intLanes="" shape="634.42,-288.74 635.56,-285.74"/>
+    <junction id="J35" type="dead_end" x="577.71" y="-137.36" incLanes="E14_0" intLanes="" shape="579.22,-137.89 576.20,-136.83"/>
+    <junction id="J36" type="dead_end" x="572.11" y="-137.06" incLanes="" intLanes="" shape="575.13,-138.12 569.09,-136.00"/>
+    <junction id="J39" type="dead_end" x="410.07" y="-195.76" incLanes="E16_0" intLanes="" shape="410.69,-194.28 409.45,-197.24"/>
+    <junction id="J45" type="dead_end" x="-65.36" y="54.38" incLanes="E19_0" intLanes="" shape="-63.76,54.39 -66.96,54.37"/>
+    <junction id="J46" type="dead_end" x="-70.05" y="53.60" incLanes="" intLanes="" shape="-66.85,53.60 -73.25,53.60"/>
+    <junction id="J49" type="dead_end" x="-245.80" y="37.94" incLanes="E21_0 E21_1" intLanes="" shape="-242.60,37.86 -249.00,38.02"/>
+    <junction id="J6" type="dead_end" x="491.35" y="-375.18" incLanes="" intLanes="" shape="488.35,-374.07 494.35,-376.29"/>
+    <junction id="J60" type="dead_end" x="-468.70" y="-90.88" incLanes="" intLanes="" shape="-470.87,-88.53 -466.53,-93.23"/>
+    <junction id="J63" type="dead_end" x="-471.92" y="-86.73" incLanes="E28_0" intLanes="" shape="-473.01,-85.56 -470.83,-87.90"/>
+    <junction id="J71" type="dead_end" x="-318.58" y="152.95" incLanes="E32_0 E32_1" intLanes="" shape="-318.63,149.75 -318.53,156.15"/>
+    <junction id="J72" type="dead_end" x="-555.99" y="145.57" incLanes="" intLanes="" shape="-557.62,148.32 -554.36,142.82"/>
+    <junction id="J78" type="dead_end" x="-447.16" y="344.85" incLanes="" intLanes="" shape="-447.22,341.65 -447.10,348.05"/>
+    <junction id="J81" type="dead_end" x="-633.29" y="301.39" incLanes="E37_0 E37_1" intLanes="" shape="-635.08,304.04 -631.50,298.74"/>
+    <junction id="J86" type="dead_end" x="-585.49" y="400.18" incLanes="" intLanes="" shape="-582.52,401.38 -588.46,398.98"/>
+    <junction id="J89" type="dead_end" x="-580.18" y="403.36" incLanes="E41_0" intLanes="" shape="-578.70,403.97 -581.66,402.75"/>
+    <junction id="J9" type="dead_end" x="485.32" y="-373.10" incLanes="E2_0 E2_1" intLanes="" shape="482.32,-371.97 488.32,-374.23"/>
+    <junction id="PredtechenskayaExit" type="priority" x="-527.89" y="157.56" incLanes="E33_0 E33_1" intLanes=":PredtechenskayaExit_0_0 :PredtechenskayaExit_1_0 :PredtechenskayaExit_1_1" shape="-522.04,164.27 -521.92,157.87 -522.68,157.37 -523.34,154.25 -526.28,154.90 -528.57,155.36 -530.50,155.50 -532.36,155.24 -534.45,154.46 -537.05,153.06 -540.31,158.56 -536.76,160.67 -534.04,162.17 -531.67,163.18 -529.20,163.80 -526.14,164.13">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="000" foes="000" cont="0"/>
+        <request index="2" response="000" foes="000" cont="0"/>
+    </junction>
+    <junction id="RozvajaXTikhvinskaya" type="priority" x="-247.28" y="-38.20" incLanes="E25_0 E25_1 E23_0 E23_1" intLanes=":RozvajaXTikhvinskaya_0_0 :RozvajaXTikhvinskaya_1_0 :RozvajaXTikhvinskaya_1_1 :RozvajaXTikhvinskaya_3_0 :RozvajaXTikhvinskaya_3_1 :RozvajaXTikhvinskaya_6_0" shape="-250.64,-28.83 -244.25,-28.99 -243.62,-31.92 -242.77,-32.97 -241.57,-33.73 -240.00,-34.22 -238.08,-34.43 -238.49,-47.11 -256.67,-46.08 -256.35,-32.66 -253.23,-32.29 -252.12,-31.77 -251.32,-31.02 -250.83,-30.04">
+        <request index="0" response="000000" foes="000000" cont="0"/>
+        <request index="1" response="000000" foes="100000" cont="0"/>
+        <request index="2" response="000000" foes="100000" cont="0"/>
+        <request index="3" response="000000" foes="000000" cont="0"/>
+        <request index="4" response="000000" foes="000000" cont="0"/>
+        <request index="5" response="000110" foes="000110" cont="1"/>
+    </junction>
+    <junction id="RozvajaXVelikaya" type="traffic_light" x="-69.90" y="-39.62" incLanes="E11_0 E24_0 E24_1 E20_0 E20_1" intLanes=":RozvajaXVelikaya_0_0 :RozvajaXVelikaya_0_1 :RozvajaXVelikaya_2_0 :RozvajaXVelikaya_2_1 :RozvajaXVelikaya_4_0 :RozvajaXVelikaya_5_0 :RozvajaXVelikaya_5_1" shape="-50.74,-43.08 -51.13,-54.54 -88.13,-51.96 -87.71,-39.52 -83.26,-38.86 -79.62,-36.53 -76.79,-32.55 -74.77,-26.91 -73.56,-19.60 -73.17,-10.64 -66.77,-10.64 -66.31,-20.43 -64.97,-28.46 -62.74,-34.75 -59.63,-39.28 -55.63,-42.06">
+        <request index="0" response="0000000" foes="1110000" cont="0"/>
+        <request index="1" response="0000000" foes="1110000" cont="0"/>
+        <request index="2" response="0000000" foes="1100000" cont="0"/>
+        <request index="3" response="0000000" foes="1100000" cont="0"/>
+        <request index="4" response="0000011" foes="0000011" cont="0"/>
+        <request index="5" response="0001111" foes="0001111" cont="0"/>
+        <request index="6" response="0001111" foes="0001111" cont="0"/>
+    </junction>
+    <junction id="clusterJ51_J52" type="priority" x="-306.66" y="-40.92" incLanes="E22_0" intLanes=":clusterJ51_J52_0_0 :clusterJ51_J52_0_1" shape="-301.22,-38.84 -301.34,-45.24 -303.72,-44.92 -305.39,-44.22 -308.03,-42.41 -309.70,-41.71 -312.08,-41.39 -312.02,-38.19">
+        <request index="0" response="00" foes="00" cont="0"/>
+        <request index="1" response="00" foes="00" cont="0"/>
+    </junction>
+    <junction id="clusterJ65_J66" type="priority" x="-442.21" y="52.88" incLanes="E29_0" intLanes=":clusterJ65_J66_0_0 :clusterJ65_J66_0_1" shape="-436.25,42.29 -439.23,41.13 -449.66,62.88 -443.70,65.22">
+        <request index="0" response="00" foes="00" cont="0"/>
+        <request index="1" response="00" foes="00" cont="0"/>
+    </junction>
+
+    <junction id=":BspXGazon_6_0" type="internal" x="-431.35" y="-53.76" incLanes=":BspXGazon_3_0 E26_0 E26_1" intLanes=":BspXGazon_0_0 :BspXGazon_1_0 :BspXGazon_5_0"/>
+    <junction id=":BspXKozmodemyanskaya_10_0" type="internal" x="-501.14" y="191.65" incLanes=":BspXKozmodemyanskaya_9_0 E30_0 E30_1" intLanes=":BspXKozmodemyanskaya_0_0 :BspXKozmodemyanskaya_1_0 :BspXKozmodemyanskaya_1_1 :BspXKozmodemyanskaya_4_0 :BspXKozmodemyanskaya_4_1 :BspXKozmodemyanskaya_6_0"/>
+    <junction id=":BspXYakovleva_8_0" type="internal" x="-552.68" y="324.68" incLanes=":BspXYakovleva_4_0 E40_0 E40_1" intLanes=":BspXYakovleva_1_0 :BspXYakovleva_1_1 :BspXYakovleva_5_0 :BspXYakovleva_6_0 :BspXYakovleva_6_1"/>
+    <junction id=":FrXBm_12_0" type="internal" x="530.43" y="-274.20" incLanes=":FrXBm_3_0 E6_0" intLanes=":FrXBm_5_0 :FrXBm_6_0 :FrXBm_7_0 :FrXBm_10_0 :FrXBm_11_0"/>
+    <junction id=":FrXBm_13_0" type="internal" x="522.17" y="-285.36" incLanes=":FrXBm_8_0 E17_0 E17_1 E17_2" intLanes=":FrXBm_0_0 :FrXBm_1_0 :FrXBm_1_1 :FrXBm_5_0 :FrXBm_10_0 :FrXBm_11_0"/>
+    <junction id=":FrXBm_14_0" type="internal" x="513.64" y="-271.62" incLanes=":FrXBm_11_0 E9_0 E9_1" intLanes=":FrXBm_1_0 :FrXBm_1_1 :FrXBm_3_0 :FrXBm_4_0 :FrXBm_5_0 :FrXBm_7_0 :FrXBm_8_0"/>
+    <junction id=":RozvajaXTikhvinskaya_6_0" type="internal" x="-253.20" y="-40.36" incLanes=":RozvajaXTikhvinskaya_5_0 E25_0 E25_1" intLanes=":RozvajaXTikhvinskaya_1_0 :RozvajaXTikhvinskaya_1_1"/>
+
+    <connection from="E1" to="E4" fromLane="0" toLane="0" via=":FrXBmSouth_4_0" dir="r" state="M"/>
+    <connection from="E1" to="E6" fromLane="0" toLane="0" via=":FrXBmSouth_5_0" dir="s" state="M"/>
+    <connection from="E1" to="E6" fromLane="1" toLane="1" via=":FrXBmSouth_5_1" dir="s" state="M"/>
+    <connection from="E10" to="E18" fromLane="0" toLane="0" via=":BridgeExit_0_0" dir="s" state="M"/>
+    <connection from="E10" to="E11" fromLane="1" toLane="0" via=":BridgeExit_1_0" dir="L" state="M"/>
+    <connection from="E11" to="E25" fromLane="0" toLane="0" via=":RozvajaXVelikaya_0_0" tl="TLS_RxV" linkIndex="0" dir="s" state="O"/>
+    <connection from="E11" to="E25" fromLane="0" toLane="1" via=":RozvajaXVelikaya_0_1" tl="TLS_RxV" linkIndex="1" dir="s" state="O"/>
+    <connection from="E12" to="E7" fromLane="0" toLane="0" via=":FrXBm_9_0" tl="TLS_FRxBM" linkIndex="9" dir="r" state="O"/>
+    <connection from="E12" to="E8" fromLane="0" toLane="0" via=":FrXBm_10_0" tl="TLS_FRxBM" linkIndex="10" dir="s" state="O"/>
+    <connection from="E12" to="E42" fromLane="1" toLane="1" via=":FrXBm_11_0" tl="TLS_FRxBM" linkIndex="11" dir="l" state="o"/>
+    <connection from="E13" to="E14" fromLane="0" toLane="0" via=":FrXBmNorthExit_0_0" dir="r" state="m"/>
+    <connection from="E15" to="E16" fromLane="0" toLane="0" via=":FrXBmNorthEntrance_0_0" dir="r" state="M"/>
+    <connection from="E15" to="E17" fromLane="0" toLane="0" via=":FrXBmNorthEntrance_1_0" dir="s" state="M"/>
+    <connection from="E15" to="E17" fromLane="1" toLane="1" via=":FrXBmNorthEntrance_1_1" dir="s" state="M"/>
+    <connection from="E15" to="E17" fromLane="1" toLane="2" via=":FrXBmNorthEntrance_1_2" dir="s" state="M"/>
+    <connection from="E17" to="E10" fromLane="0" toLane="0" via=":FrXBm_0_0" tl="TLS_FRxBM" linkIndex="0" dir="r" state="O"/>
+    <connection from="E17" to="E7" fromLane="1" toLane="1" via=":FrXBm_1_0" tl="TLS_FRxBM" linkIndex="1" dir="s" state="o"/>
+    <connection from="E17" to="E7" fromLane="2" toLane="2" via=":FrXBm_1_1" tl="TLS_FRxBM" linkIndex="2" dir="s" state="o"/>
+    <connection from="E17" to="E8" fromLane="2" toLane="1" via=":FrXBm_3_0" tl="TLS_FRxBM" linkIndex="3" dir="l" state="o"/>
+    <connection from="E18" to="E19" fromLane="0" toLane="0" via=":BridgeXVelikaya_0_0" tl="TLS_RxV" linkIndex="7" dir="r" state="O"/>
+    <connection from="E20" to="E25" fromLane="0" toLane="0" via=":RozvajaXVelikaya_4_0" tl="TLS_RxV" linkIndex="4" dir="r" state="o"/>
+    <connection from="E20" to="E12" fromLane="0" toLane="0" via=":RozvajaXVelikaya_5_0" tl="TLS_RxV" linkIndex="5" dir="l" state="o"/>
+    <connection from="E20" to="E12" fromLane="1" toLane="1" via=":RozvajaXVelikaya_5_1" tl="TLS_RxV" linkIndex="6" dir="l" state="o"/>
+    <connection from="E22" to="E23" fromLane="0" toLane="0" via=":clusterJ51_J52_0_0" dir="s" state="M"/>
+    <connection from="E22" to="E23" fromLane="0" toLane="1" via=":clusterJ51_J52_0_1" dir="s" state="M"/>
+    <connection from="E23" to="E24" fromLane="0" toLane="0" via=":RozvajaXTikhvinskaya_3_0" dir="s" state="M"/>
+    <connection from="E23" to="E24" fromLane="1" toLane="1" via=":RozvajaXTikhvinskaya_3_1" dir="s" state="M"/>
+    <connection from="E23" to="E21" fromLane="1" toLane="1" via=":RozvajaXTikhvinskaya_5_0" dir="l" state="m"/>
+    <connection from="E24" to="E12" fromLane="0" toLane="0" via=":RozvajaXVelikaya_2_0" tl="TLS_RxV" linkIndex="2" dir="s" state="O"/>
+    <connection from="E24" to="E12" fromLane="1" toLane="1" via=":RozvajaXVelikaya_2_1" tl="TLS_RxV" linkIndex="3" dir="s" state="O"/>
+    <connection from="E25" to="E21" fromLane="0" toLane="0" via=":RozvajaXTikhvinskaya_0_0" dir="r" state="M"/>
+    <connection from="E25" to="E26" fromLane="0" toLane="0" via=":RozvajaXTikhvinskaya_1_0" dir="s" state="M"/>
+    <connection from="E25" to="E26" fromLane="1" toLane="1" via=":RozvajaXTikhvinskaya_1_1" dir="s" state="M"/>
+    <connection from="E26" to="E29" fromLane="0" toLane="0" via=":BspXGazon_0_0" tl="TLS_BSPxG" linkIndex="0" dir="r" state="O"/>
+    <connection from="E26" to="E28" fromLane="1" toLane="0" via=":BspXGazon_1_0" tl="TLS_BSPxG" linkIndex="1" dir="l" state="O"/>
+    <connection from="E27" to="E22" fromLane="0" toLane="0" via=":BspXGazon_2_0" tl="TLS_BSPxG" linkIndex="2" dir="s" state="O"/>
+    <connection from="E27" to="E29" fromLane="1" toLane="0" via=":BspXGazon_3_0" tl="TLS_BSPxG" linkIndex="3" dir="l" state="o"/>
+    <connection from="E29" to="E30" fromLane="0" toLane="0" via=":clusterJ65_J66_0_0" dir="s" state="M"/>
+    <connection from="E29" to="E30" fromLane="0" toLane="1" via=":clusterJ65_J66_0_1" dir="s" state="M"/>
+    <connection from="E30" to="E32" fromLane="0" toLane="0" via=":BspXKozmodemyanskaya_0_0" tl="TLS_BSPxK" linkIndex="0" dir="r" state="O"/>
+    <connection from="E30" to="E38" fromLane="0" toLane="0" via=":BspXKozmodemyanskaya_1_0" tl="TLS_BSPxK" linkIndex="1" dir="s" state="O"/>
+    <connection from="E30" to="E38" fromLane="1" toLane="1" via=":BspXKozmodemyanskaya_1_1" tl="TLS_BSPxK" linkIndex="2" dir="s" state="O"/>
+    <connection from="E31" to="E28" fromLane="0" toLane="0" via=":BspXGazon_4_0" tl="TLS_BSPxG" linkIndex="4" dir="r" state="o"/>
+    <connection from="E31" to="E22" fromLane="1" toLane="0" via=":BspXGazon_5_0" tl="TLS_BSPxG" linkIndex="5" dir="l" state="o"/>
+    <connection from="E33" to="E35" fromLane="0" toLane="0" via=":PredtechenskayaExit_0_0" dir="R" state="M"/>
+    <connection from="E33" to="E34" fromLane="0" toLane="0" via=":PredtechenskayaExit_1_0" dir="s" state="M"/>
+    <connection from="E33" to="E34" fromLane="1" toLane="1" via=":PredtechenskayaExit_1_1" dir="s" state="M"/>
+    <connection from="E34" to="E32" fromLane="0" toLane="0" via=":BspXKozmodemyanskaya_4_0" tl="TLS_BSPxK" linkIndex="4" dir="s" state="o"/>
+    <connection from="E34" to="E32" fromLane="1" toLane="1" via=":BspXKozmodemyanskaya_4_1" tl="TLS_BSPxK" linkIndex="5" dir="s" state="o"/>
+    <connection from="E34" to="E38" fromLane="1" toLane="1" via=":BspXKozmodemyanskaya_6_0" tl="TLS_BSPxK" linkIndex="6" dir="l" state="o"/>
+    <connection from="E35" to="E31" fromLane="0" toLane="0" via=":BspXKozmodemyanskaya_3_0" tl="TLS_BSPxK" linkIndex="3" dir="r" state="o"/>
+    <connection from="E36" to="E41" fromLane="0" toLane="0" via=":BspXYakovleva_0_0" tl="TLS_BSPxY" linkIndex="0" dir="r" state="o"/>
+    <connection from="E36" to="E37" fromLane="0" toLane="0" via=":BspXYakovleva_1_0" tl="TLS_BSPxY" linkIndex="1" dir="s" state="o"/>
+    <connection from="E36" to="E37" fromLane="1" toLane="1" via=":BspXYakovleva_1_1" tl="TLS_BSPxY" linkIndex="2" dir="s" state="o"/>
+    <connection from="E38" to="E41" fromLane="0" toLane="0" via=":BspXYakovleva_3_0" tl="TLS_BSPxY" linkIndex="3" dir="s" state="O"/>
+    <connection from="E38" to="E37" fromLane="1" toLane="1" via=":BspXYakovleva_4_0" tl="TLS_BSPxY" linkIndex="4" dir="l" state="o"/>
+    <connection from="E39" to="E31" fromLane="0" toLane="0" via=":BspXKozmodemyanskaya_7_0" tl="TLS_BSPxK" linkIndex="7" dir="s" state="O"/>
+    <connection from="E39" to="E31" fromLane="1" toLane="1" via=":BspXKozmodemyanskaya_7_1" tl="TLS_BSPxK" linkIndex="8" dir="s" state="O"/>
+    <connection from="E39" to="E32" fromLane="1" toLane="1" via=":BspXKozmodemyanskaya_9_0" tl="TLS_BSPxK" linkIndex="9" dir="l" state="o"/>
+    <connection from="E40" to="E37" fromLane="0" toLane="0" via=":BspXYakovleva_5_0" tl="TLS_BSPxY" linkIndex="5" dir="r" state="O"/>
+    <connection from="E40" to="E39" fromLane="1" toLane="0" via=":BspXYakovleva_6_0" tl="TLS_BSPxY" linkIndex="6" dir="s" state="O"/>
+    <connection from="E40" to="E39" fromLane="1" toLane="1" via=":BspXYakovleva_6_1" tl="TLS_BSPxY" linkIndex="7" dir="s" state="O"/>
+    <connection from="E42" to="E14" fromLane="0" toLane="0" via=":FrXBmNorthExit_1_0" dir="s" state="m"/>
+    <connection from="E42" to="E14" fromLane="1" toLane="0" via=":FrXBmNorthExit_1_1" dir="s" state="M"/>
+    <connection from="E6" to="E8" fromLane="0" toLane="0" via=":FrXBm_6_0" tl="TLS_FRxBM" linkIndex="6" dir="r" state="o"/>
+    <connection from="E6" to="E42" fromLane="0" toLane="0" via=":FrXBm_7_0" tl="TLS_FRxBM" linkIndex="7" dir="s" state="o"/>
+    <connection from="E6" to="E10" fromLane="1" toLane="1" via=":FrXBm_8_0" tl="TLS_FRxBM" linkIndex="8" dir="l" state="o"/>
+    <connection from="E7" to="E5" fromLane="0" toLane="0" via=":FrXBmSouth_0_0" dir="r" state="M"/>
+    <connection from="E7" to="E5" fromLane="1" toLane="1" via=":FrXBmSouth_0_1" dir="r" state="M"/>
+    <connection from="E7" to="E2" fromLane="1" toLane="0" via=":FrXBmSouth_2_0" dir="s" state="M"/>
+    <connection from="E7" to="E2" fromLane="2" toLane="1" via=":FrXBmSouth_2_1" dir="s" state="M"/>
+    <connection from="E9" to="E42" fromLane="0" toLane="0" via=":FrXBm_4_0" tl="TLS_FRxBM" linkIndex="4" dir="r" state="O"/>
+    <connection from="E9" to="E10" fromLane="1" toLane="1" via=":FrXBm_5_0" tl="TLS_FRxBM" linkIndex="5" dir="s" state="O"/>
+
+    <connection from=":BridgeExit_0" to="E18" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":BridgeExit_1" to="E11" fromLane="0" toLane="0" dir="L" state="M"/>
+    <connection from=":BridgeXVelikaya_0" to="E19" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":BspXGazon_0" to="E29" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":BspXGazon_1" to="E28" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":BspXGazon_2" to="E22" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":BspXGazon_3" to="E29" fromLane="0" toLane="0" via=":BspXGazon_6_0" dir="l" state="m"/>
+    <connection from=":BspXGazon_6" to="E29" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":BspXGazon_4" to="E28" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":BspXGazon_5" to="E22" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_0" to="E32" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_1" to="E38" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_1" to="E38" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_3" to="E31" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_4" to="E32" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_4" to="E32" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_6" to="E38" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_7" to="E31" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_7" to="E31" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":BspXKozmodemyanskaya_9" to="E32" fromLane="0" toLane="1" via=":BspXKozmodemyanskaya_10_0" dir="l" state="m"/>
+    <connection from=":BspXKozmodemyanskaya_10" to="E32" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":BspXYakovleva_0" to="E41" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":BspXYakovleva_1" to="E37" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":BspXYakovleva_1" to="E37" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":BspXYakovleva_3" to="E41" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":BspXYakovleva_4" to="E37" fromLane="0" toLane="1" via=":BspXYakovleva_8_0" dir="l" state="m"/>
+    <connection from=":BspXYakovleva_8" to="E37" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":BspXYakovleva_5" to="E37" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":BspXYakovleva_6" to="E39" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":BspXYakovleva_6" to="E39" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":FrXBm_0" to="E10" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":FrXBm_1" to="E7" fromLane="0" toLane="1" dir="s" state="M"/>
+    <connection from=":FrXBm_1" to="E7" fromLane="1" toLane="2" dir="s" state="M"/>
+    <connection from=":FrXBm_3" to="E8" fromLane="0" toLane="1" via=":FrXBm_12_0" dir="l" state="m"/>
+    <connection from=":FrXBm_12" to="E8" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":FrXBm_4" to="E42" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":FrXBm_5" to="E10" fromLane="0" toLane="1" dir="s" state="M"/>
+    <connection from=":FrXBm_6" to="E8" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":FrXBm_7" to="E42" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":FrXBm_8" to="E10" fromLane="0" toLane="1" via=":FrXBm_13_0" dir="l" state="m"/>
+    <connection from=":FrXBm_13" to="E10" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":FrXBm_9" to="E7" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":FrXBm_10" to="E8" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":FrXBm_11" to="E42" fromLane="0" toLane="1" via=":FrXBm_14_0" dir="l" state="m"/>
+    <connection from=":FrXBm_14" to="E42" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":FrXBmNorthEntrance_0" to="E16" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":FrXBmNorthEntrance_1" to="E17" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":FrXBmNorthEntrance_1" to="E17" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":FrXBmNorthEntrance_1" to="E17" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":FrXBmNorthExit_0" to="E14" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":FrXBmNorthExit_1" to="E14" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":FrXBmNorthExit_1" to="E14" fromLane="1" toLane="0" dir="s" state="M"/>
+    <connection from=":FrXBmSouth_0" to="E5" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":FrXBmSouth_0" to="E5" fromLane="1" toLane="1" dir="r" state="M"/>
+    <connection from=":FrXBmSouth_2" to="E2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":FrXBmSouth_2" to="E2" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":FrXBmSouth_4" to="E4" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":FrXBmSouth_5" to="E6" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":FrXBmSouth_5" to="E6" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":PredtechenskayaExit_0" to="E35" fromLane="0" toLane="0" dir="R" state="M"/>
+    <connection from=":PredtechenskayaExit_1" to="E34" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":PredtechenskayaExit_1" to="E34" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":RozvajaXTikhvinskaya_0" to="E21" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":RozvajaXTikhvinskaya_1" to="E26" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":RozvajaXTikhvinskaya_1" to="E26" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":RozvajaXTikhvinskaya_3" to="E24" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":RozvajaXTikhvinskaya_3" to="E24" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":RozvajaXTikhvinskaya_5" to="E21" fromLane="0" toLane="1" via=":RozvajaXTikhvinskaya_6_0" dir="l" state="m"/>
+    <connection from=":RozvajaXTikhvinskaya_6" to="E21" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":RozvajaXVelikaya_0" to="E25" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":RozvajaXVelikaya_0" to="E25" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":RozvajaXVelikaya_2" to="E12" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":RozvajaXVelikaya_2" to="E12" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":RozvajaXVelikaya_4" to="E25" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":RozvajaXVelikaya_5" to="E12" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":RozvajaXVelikaya_5" to="E12" fromLane="1" toLane="1" dir="l" state="M"/>
+    <connection from=":clusterJ51_J52_0" to="E23" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":clusterJ51_J52_0" to="E23" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":clusterJ65_J66_0" to="E30" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":clusterJ65_J66_0" to="E30" fromLane="1" toLane="1" dir="s" state="M"/>
+
+</net>

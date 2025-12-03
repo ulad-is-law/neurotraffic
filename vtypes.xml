@@ -1,0 +1,7 @@
+<additional>
+    <vTypeDistribution id="mix">
+        <vType id="0" prob="0.7" vClass="passenger" color="green"/>
+        <vType id="1" prob="0.2" vClass="truck" color="red"/>
+        <vType id="2" prob="0.1" vClass="bus"/>
+    </vTypeDistribution>
+</additional>
